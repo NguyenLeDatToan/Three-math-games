@@ -1,5 +1,7 @@
 # Three Math Games (Python + Colab)
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NguyenLeDatToan/Three-math-games/blob/main/three_math_games.ipynb)
+
 Ba trò chơi toán học:
 
 - Scatter plot game: Sinh ngẫu nhiên điểm trên mặt phẳng; người chơi nhập tọa độ (x, y). Có chế độ khó với phạm vi lớn hơn.
