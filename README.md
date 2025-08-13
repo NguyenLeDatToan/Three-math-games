@@ -6,6 +6,10 @@ Ba trò chơi toán học:
 - Algebra practice: Tạo bài tập một bước và hai bước với số nguyên dương/âm; người chơi nhập đáp án.
 - Projectile game: Vẽ "tường" có vị trí/chiều cao ngẫu nhiên; người chơi chỉnh parabol y = ax^2 + bx + c (bằng sliders) để vượt tường. Level 2: nhập a, b, c trực tiếp (không sliders).
 
+## Liên kết Colab (chia sẻ công khai)
+
+- https://colab.research.google.com/github/NguyenLeDatToan/Three-math-games/blob/main/three_math_games.ipynb
+
 ## Dùng trên Google Colab
 
 1. Mở Google Colab: https://colab.research.google.com/
